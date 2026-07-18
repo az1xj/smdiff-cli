@@ -1,0 +1,15 @@
+{
+  "name": "smdiff-cli",
+  "version": "0.1.0",
+  "description": "Diff two sitemap.xml files and list added and removed URLs.",
+  "type": "module",
+  "license": "MIT",
+  "author": "az1xj",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
